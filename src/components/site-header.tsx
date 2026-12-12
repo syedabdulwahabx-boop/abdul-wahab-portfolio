@@ -5,10 +5,11 @@ import { SocialLinks } from "@/components/social-icons";
 
 export function SiteHeader() {
   return (
-    <header className="animate-rise fixed inset-x-0 top-0 z-50 bg-background/90 backdrop-blur-xl">
+    <header className="fixed inset-x-0 top-0 z-50">
+      <div aria-hidden="true" className="nav-veil pointer-events-none absolute inset-x-0 top-0 -z-10" />
       <nav
         aria-label="Main"
-        className="flex w-full items-center justify-center px-4 py-3 md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4 md:px-8"
+        className="animate-blur-in flex w-full items-center justify-center px-4 pb-3 pt-6 md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4 md:px-8 md:pt-7"
       >
         <SocialLinks className="hidden justify-self-start md:flex" />
 
