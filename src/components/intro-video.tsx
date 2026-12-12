@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import videoAsset from "@/assets/videos/abdul-wahab-portfolio-intro.mp4.asset.json";
-import posterAsset from "@/assets/videos/abdul-wahab-portfolio-intro-poster.jpg.asset.json";
+import videoAsset from "@/assets/videos/abdul-wahab-portfolio-intro-white.mp4.asset.json";
+import posterAsset from "@/assets/videos/abdul-wahab-portfolio-intro-white-poster.jpg.asset.json";
 
 /** Silent looping intro film. It loads and plays only while on screen; visitors who prefer less motion get play controls instead. */
 export function IntroVideo() {
