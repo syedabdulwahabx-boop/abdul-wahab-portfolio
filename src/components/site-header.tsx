@@ -5,7 +5,7 @@ import { SocialLinks } from "@/components/social-icons";
 
 export function SiteHeader() {
   return (
-    <header className="animate-rise shadow-soft fixed inset-x-0 top-0 z-50 border-b border-border bg-background/85 backdrop-blur-xl">
+    <header className="animate-rise fixed inset-x-0 top-0 z-50 bg-background/90 backdrop-blur-xl">
       <nav
         aria-label="Main"
         className="flex w-full items-center justify-center px-4 py-3 md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4 md:px-8"
