@@ -81,28 +81,28 @@
 
 :root {
   --radius: 1rem;
-  --background: oklch(1 0 0);
+  --background: oklch(0.972 0.02 232);
   --foreground: oklch(0.27 0.075 256);
-  --card: oklch(1 0 0);
+  --card: oklch(0.972 0.02 232);
   --card-foreground: oklch(0.27 0.075 256);
-  --popover: oklch(1 0 0);
+  --popover: oklch(0.972 0.02 232);
   --popover-foreground: oklch(0.27 0.075 256);
   --primary: oklch(0.68 0.135 238);
   --primary-foreground: oklch(1 0 0);
   --primary-glow: oklch(0.87 0.075 225);
   --primary-deep: oklch(0.56 0.16 250);
   --name-light: oklch(0.79 0.105 230);
-  --surface-sky: oklch(0.985 0.004 240);
-  --secondary: oklch(0.965 0.008 240);
+  --surface-sky: oklch(0.972 0.02 232);
+  --secondary: oklch(0.945 0.03 232);
   --secondary-foreground: oklch(0.27 0.075 256);
-  --muted: oklch(0.978 0.005 240);
+  --muted: oklch(0.972 0.02 232);
   --muted-foreground: oklch(0.47 0.05 252);
-  --accent: oklch(0.96 0.012 235);
+  --accent: oklch(0.945 0.03 232);
   --accent-foreground: oklch(0.27 0.075 256);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.93 0.012 240);
-  --input: oklch(0.93 0.012 240);
+  --border: oklch(0.905 0.035 232);
+  --input: oklch(0.905 0.035 232);
   --ring: oklch(0.68 0.135 238);
   --gradient-sky: linear-gradient(135deg, oklch(0.76 0.115 226), var(--primary-deep));
   --gradient-soft: linear-gradient(180deg, var(--surface-sky), var(--background));
@@ -177,6 +177,7 @@ html {
 body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.6s ease, color 0.6s ease;
 }
 
 @utility bg-sky-gradient {
@@ -185,7 +186,7 @@ body {
 @utility bg-soft-gradient {
   background-image: var(--gradient-soft);
 }
-/* Pure white page colour; the same on every side and screen size. */
+/* One even white-and-light-blue colour for page, boxes and top bar. */
 @utility bg-page-wash {
   background-color: var(--background);
 }
