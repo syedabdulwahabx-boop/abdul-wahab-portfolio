@@ -1,8 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Code2, Gauge, Mail, Smartphone, Sparkles } from "lucide-react";
-import { Backdrop } from "@/components/backdrop";
 import { BrandName } from "@/components/brand-name";
-import { IntroVideo } from "@/components/intro-video";
 import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
@@ -83,12 +81,12 @@ const projects = [
 function Index() {
   return (
     <div className="relative isolate min-h-screen overflow-x-clip bg-background text-foreground">
-      <Backdrop />
+      <div aria-hidden="true" className="bg-page-wash pointer-events-none fixed inset-0 -z-10" />
       <SiteHeader />
 
       <main>
         {/* Intro */}
-        <section className="relative flex min-h-[78svh] items-center justify-center px-5 pb-16 pt-32">
+        <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
             <p
               className="animate-rise inline-flex items-center gap-2 rounded-full border border-border bg-background/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground backdrop-blur sm:text-sm"
@@ -128,17 +126,6 @@ function Index() {
               </a>
             </div>
           </div>
-        </section>
-
-        {/* Intro film */}
-        <section id="film" className="scroll-mt-28 px-5 pb-4 sm:pb-8">
-          <Reveal className="mx-auto max-w-5xl">
-            <div className="shadow-sky rounded-[1.75rem] border border-border bg-card p-2 sm:p-3">
-              <div className="overflow-hidden rounded-[1.25rem]">
-                <IntroVideo />
-              </div>
-            </div>
-          </Reveal>
         </section>
 
         {/* About */}

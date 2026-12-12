@@ -33,4 +33,4 @@ use the editor.
 - Personal details (name, role, contact links) live in `src/lib/profile.ts`; components read from it. Why: one place to update when the owner sends real details.
 - The two-tone name with signature is `BrandName` (`src/components/brand-name.tsx`), sized by the parent's font-size. Why: header, intro and footer must stay identical.
 - Colors, gradients, shadows and animations are tokens/utilities in `src/styles.css`; no hard-coded color classes in components.
-- Videos and their poster images are CDN assets under `src/assets/videos/*.asset.json`; the MP4 itself never goes in the repo. Why: large binaries block commits.
+- Any video or large media is a CDN asset (`*.asset.json` pointer); the binary never goes in the repo. Why: large binaries block commits.
