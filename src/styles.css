@@ -185,19 +185,9 @@ body {
 @utility bg-soft-gradient {
   background-image: var(--gradient-soft);
 }
-/* White page with a faint light-blue mix drifting in from two corners. */
+/* Even, near-white page colour with a barely-there hint of light blue; the same on every side and screen size. */
 @utility bg-page-wash {
-  background-image:
-    radial-gradient(
-      ellipse 70% 55% at 0% 0%,
-      color-mix(in oklab, var(--primary-glow) 26%, transparent),
-      transparent 70%
-    ),
-    radial-gradient(
-      ellipse 65% 55% at 100% 100%,
-      color-mix(in oklab, var(--primary-glow) 22%, transparent),
-      transparent 70%
-    );
+  background-color: color-mix(in oklab, var(--primary-glow) 7%, var(--background));
 }
 @utility shadow-sky {
   box-shadow: var(--shadow-sky);
