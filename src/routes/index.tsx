@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Code2, Gauge, Mail, Smartphone, Sparkles } from "lucide-react";
 import { BrandName } from "@/components/brand-name";
+import { IntroVideo } from "@/components/intro-video";
 import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
@@ -81,24 +82,11 @@ const projects = [
 function Index() {
   return (
     <div className="relative isolate min-h-screen overflow-x-clip bg-background text-foreground">
-      <div aria-hidden="true" className="bg-fine-grid pointer-events-none fixed inset-0 -z-10" />
       <SiteHeader />
 
       <main>
         {/* Intro */}
-        <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-            <div className="animate-blob absolute -left-24 top-24 size-72 rounded-full bg-primary-glow/25 blur-3xl sm:size-96" />
-            <div
-              className="animate-blob absolute -right-20 bottom-10 size-72 rounded-full bg-primary-glow/25 blur-3xl sm:size-[28rem]"
-              style={{ animationDelay: "-5s" }}
-            />
-            <div
-              className="animate-blob absolute left-1/2 top-1/3 size-56 -translate-x-1/2 rounded-full bg-primary-glow/15 blur-3xl"
-              style={{ animationDelay: "-9s" }}
-            />
-          </div>
-
+        <section className="relative flex min-h-[78svh] items-center justify-center px-5 pb-16 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
             <p
               className="animate-rise inline-flex items-center gap-2 rounded-full border border-border bg-background/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground backdrop-blur sm:text-sm"
@@ -138,6 +126,17 @@ function Index() {
               </a>
             </div>
           </div>
+        </section>
+
+        {/* Intro film */}
+        <section id="film" className="scroll-mt-28 px-5 pb-4 sm:pb-8">
+          <Reveal className="mx-auto max-w-5xl">
+            <div className="shadow-sky rounded-[1.75rem] border border-border bg-card p-2 sm:p-3">
+              <div className="overflow-hidden rounded-[1.25rem]">
+                <IntroVideo />
+              </div>
+            </div>
+          </Reveal>
         </section>
 
         {/* About */}
@@ -216,10 +215,10 @@ function Index() {
                   <article className="group shadow-soft h-full overflow-hidden rounded-3xl border border-border bg-card transition duration-300 hover:-translate-y-2 hover:shadow-sky">
                     <div
                       aria-hidden="true"
-                      className="bg-sky-gradient relative h-48 overflow-hidden"
+                      className="relative h-48 overflow-hidden border-b border-border bg-muted"
                     >
-                      <div className="absolute -right-8 -top-8 size-36 rounded-full bg-primary-foreground/20 transition-transform duration-700 group-hover:scale-150" />
-                      <div className="absolute inset-x-6 bottom-0 h-32 translate-y-4 rounded-t-2xl bg-background/95 p-4 transition-transform duration-500 group-hover:translate-y-0">
+                      <div className="absolute -right-8 -top-8 size-36 rounded-full bg-primary-glow/50 transition-transform duration-700 group-hover:scale-150" />
+                      <div className="absolute inset-x-6 bottom-0 h-32 translate-y-4 shadow-soft rounded-t-2xl border border-border bg-background p-4 transition-transform duration-500 group-hover:translate-y-0">
                         <div className="h-2.5 w-1/3 rounded-full bg-primary-glow" />
                         <div className="mt-3 h-2 w-4/5 rounded-full bg-secondary" />
                         <div className="mt-2 h-2 w-3/5 rounded-full bg-secondary" />
@@ -246,21 +245,12 @@ function Index() {
         {/* Contact */}
         <section id="contact" className="scroll-mt-28 px-5 pb-20 sm:pb-28">
           <Reveal className="mx-auto max-w-6xl">
-            <div className="bg-sky-gradient shadow-sky relative overflow-hidden rounded-[2rem] px-6 py-16 text-center text-primary-foreground sm:px-12 sm:py-20">
-              <div
-                aria-hidden="true"
-                className="animate-blob absolute -left-16 -top-16 size-64 rounded-full bg-primary-foreground/15 blur-2xl"
-              />
-              <div
-                aria-hidden="true"
-                className="animate-blob absolute -bottom-20 -right-10 size-72 rounded-full bg-primary-foreground/15 blur-2xl"
-                style={{ animationDelay: "-6s" }}
-              />
+            <div className="shadow-soft relative overflow-hidden rounded-[2rem] border border-border bg-card px-6 py-16 text-center sm:px-12 sm:py-20">
               <div className="relative">
                 <h2 className="font-display text-3xl font-bold tracking-tight sm:text-5xl">
                   Let's build something together.
                 </h2>
-                <p className="mx-auto mt-4 max-w-xl text-primary-foreground/90 sm:text-lg">
+                <p className="mx-auto mt-4 max-w-xl text-muted-foreground sm:text-lg">
                   Have a project in mind? Send me a message and I'll get back to you soon.
                 </p>
                 <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
@@ -268,7 +258,7 @@ function Index() {
                     href={profile.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="shine inline-flex h-12 items-center gap-2 rounded-full bg-background px-6 font-semibold text-primary-deep transition-transform duration-300 hover:-translate-y-1"
+                    className="shine bg-sky-gradient shadow-sky inline-flex h-12 items-center gap-2 rounded-full px-6 font-semibold text-primary-foreground transition-transform duration-300 hover:-translate-y-1"
                   >
                     <WhatsappIcon className="size-5" /> WhatsApp
                   </a>
@@ -276,13 +266,13 @@ function Index() {
                     href={profile.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex h-12 items-center gap-2 rounded-full bg-background px-6 font-semibold text-primary-deep transition-transform duration-300 hover:-translate-y-1"
+                    className="inline-flex h-12 items-center gap-2 rounded-full border border-border bg-background px-6 font-semibold text-foreground transition duration-300 hover:-translate-y-1 hover:border-primary hover:text-primary-deep"
                   >
                     <LinkedinIcon className="size-5" /> LinkedIn
                   </a>
                   <a
                     href={`mailto:${profile.email}`}
-                    className="inline-flex h-12 items-center gap-2 rounded-full border border-primary-foreground/60 px-6 font-semibold text-primary-foreground transition duration-300 hover:-translate-y-1 hover:bg-primary-foreground/15"
+                    className="inline-flex h-12 items-center gap-2 rounded-full border border-border bg-background px-6 font-semibold text-foreground transition duration-300 hover:-translate-y-1 hover:border-primary hover:text-primary-deep"
                   >
                     <Mail className="size-5" /> Email
                   </a>
