@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Code2, Gauge, Mail, Smartphone, Sparkles } from "lucide-react";
+import { Backdrop } from "@/components/backdrop";
 import { BrandName } from "@/components/brand-name";
 import { IntroVideo } from "@/components/intro-video";
 import { Reveal } from "@/components/reveal";
@@ -82,6 +83,7 @@ const projects = [
 function Index() {
   return (
     <div className="relative isolate min-h-screen overflow-x-clip bg-background text-foreground">
+      <Backdrop />
       <SiteHeader />
 
       <main>
