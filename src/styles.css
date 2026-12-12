@@ -185,6 +185,13 @@ body {
 @utility bg-soft-gradient {
   background-image: var(--gradient-soft);
 }
+@utility bg-fine-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--primary) 9%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--primary) 9%, transparent) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, black 20%, transparent 85%);
+}
 @utility shadow-sky {
   box-shadow: var(--shadow-sky);
 }

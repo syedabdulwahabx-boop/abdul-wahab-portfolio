@@ -80,20 +80,21 @@ const projects = [
 
 function Index() {
   return (
-    <div className="min-h-screen overflow-x-clip bg-background text-foreground">
+    <div className="relative isolate min-h-screen overflow-x-clip bg-background text-foreground">
+      <div aria-hidden="true" className="bg-fine-grid pointer-events-none fixed inset-0 -z-10" />
       <SiteHeader />
 
       <main>
         {/* Intro */}
-        <section className="bg-soft-gradient relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
+        <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-            <div className="animate-blob absolute -left-24 top-24 size-72 rounded-full bg-primary-glow/60 blur-3xl sm:size-96" />
+            <div className="animate-blob absolute -left-24 top-24 size-72 rounded-full bg-primary-glow/25 blur-3xl sm:size-96" />
             <div
-              className="animate-blob absolute -right-20 bottom-10 size-72 rounded-full bg-primary/30 blur-3xl sm:size-[28rem]"
+              className="animate-blob absolute -right-20 bottom-10 size-72 rounded-full bg-primary-glow/25 blur-3xl sm:size-[28rem]"
               style={{ animationDelay: "-5s" }}
             />
             <div
-              className="animate-blob absolute left-1/2 top-1/3 size-56 -translate-x-1/2 rounded-full bg-primary-glow/40 blur-3xl"
+              className="animate-blob absolute left-1/2 top-1/3 size-56 -translate-x-1/2 rounded-full bg-primary-glow/15 blur-3xl"
               style={{ animationDelay: "-9s" }}
             />
           </div>
@@ -172,7 +173,7 @@ function Index() {
         </section>
 
         {/* Services */}
-        <section id="services" className="scroll-mt-28 bg-surface-sky px-5 py-20 sm:py-28">
+        <section id="services" className="scroll-mt-28 px-5 py-20 sm:py-28">
           <div className="mx-auto max-w-6xl">
             <Reveal className="max-w-2xl">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary-deep">
